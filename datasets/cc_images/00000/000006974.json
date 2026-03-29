@@ -1,0 +1,13 @@
+{
+    "caption": "A sculpture of Monarch Butterfly larva (caterpillar) on a leaf in a garden.",
+    "url": "https://oaklandcountyblog.com/wp-content/uploads/2018/09/img_6551-3.jpg",
+    "key": "000006974",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 3917,
+    "original_height": 2938,
+    "exif": "{\"Image Tag 0x000B\": \"Windows Photo Editor 6.3.9600.17418\", \"Image ImageDescription\": \"\", \"Image Make\": \"Canon\", \"Image Model\": \"Canon PowerShot SX60 HS\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"180\", \"Image YResolution\": \"180\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Windows Photo Editor 6.3.9600.17418\", \"Image DateTime\": \"2018:09:17 12:53:30\", \"Image Artist\": \"\", \"Image YCbCrPositioning\": \"Co-sited\", \"Image Copyright\": \"\", \"Image ExifOffset\": \"2436\", \"GPS GPSVersionID\": \"[0, 0, 0, 0]\", \"Image GPSInfo\": \"10784\", \"Image Padding\": \"[]\", \"EXIF ExposureTime\": \"1/400\", \"EXIF FNumber\": \"4\", \"EXIF ISOSpeedRatings\": \"125\", \"EXIF SensitivityType\": \"Standard Output Sensitivity and Recommended Exposure Index\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2018:09:15 16:16:12\", \"EXIF DateTimeDigitized\": \"2018:09:15 16:16:12\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF CompressedBitsPerPixel\": \"3\", \"EXIF ShutterSpeedValue\": \"277/32\", \"EXIF ApertureValue\": \"4\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"4\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"221/40\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"4608\", \"EXIF ExifImageLength\": \"3456\", \"Interoperability InteroperabilityVersion\": \"[0, 0, 0, 0]\", \"Interoperability RelatedImageWidth\": \"4608\", \"Interoperability RelatedImageLength\": \"3456\", \"EXIF InteroperabilityOffset\": \"10716\", \"EXIF FocalPlaneXResolution\": \"512000/27\", \"EXIF FocalPlaneYResolution\": \"1728000/91\", \"EXIF FocalPlaneResolutionUnit\": \"2\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF FileSource\": \"0\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF DigitalZoomRatio\": \"1\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF CameraOwnerName\": \"\", \"EXIF Padding\": \"[]\", \"EXIF OffsetSchema\": \"4124\"}",
+    "sha256": "af35e99992b67dfffb02002fcab2d42465efa5f9abb01042b0c181cbb7f340fa"
+}

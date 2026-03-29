@@ -1,0 +1,1 @@
+Remove the audio amplification PCB from the metal electronics box.

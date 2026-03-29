@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> serves a tasty dinner. Staff Photo <PERSON>",
+    "url": "https://images.squarespace-cdn.com/content/v1/56002f2fe4b080cffd236217/1587567678758-BVL3HACRDTEP73S5Q0UJ/ke17ZwdGBToddI8pDm48kKcgX4qhPna-Zh_zKM4ON9EUqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcNN-q2h5VqF6GJcutvD6bo3nsiSrisMpCPrPZh0Usjg7Qk-uWZc0f9wKxqllNymjk/07.jpg?format=1000w",
+    "key": "000003777",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1000,
+    "original_height": 510,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"168\", \"Image YResolution\": \"168\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"1000\", \"EXIF ExifImageLength\": \"510\"}",
+    "sha256": "9b32ed71b9ad377374dcc9e0480a2da9a6dbf6c3c2930ca6c3bf745f2293e565"
+}

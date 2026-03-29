@@ -1,0 +1,13 @@
+{
+    "caption": "A muddy road on the Gowan Orchards",
+    "url": "http://menustories.com/images/photos/gowan-37.jpg",
+    "key": "000007292",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 800,
+    "original_height": 1199,
+    "exif": "{\"Image ImageWidth\": \"3908\", \"Image ImageLength\": \"5855\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image Compression\": \"Uncompressed\", \"Image PhotometricInterpretation\": \"2\", \"Image Make\": \"NIKON CORPORATION\", \"Image Model\": \"NIKON D750\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CC 2017 (Macintosh)\", \"Image DateTime\": \"2016:11:23 15:16:04\", \"Image ExifOffset\": \"328\", \"GPS GPSVersionID\": \"[0, 0, 0, 0]\", \"Image GPSInfo\": \"844\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"958\", \"Thumbnail JPEGInterchangeFormatLength\": \"5279\", \"EXIF DateTime\": \"2016:10:29 12:18:04\", \"EXIF ExposureTime\": \"1/320\", \"EXIF FNumber\": \"9\", \"EXIF ExposureProgram\": \"Unidentified\", \"EXIF ISOSpeedRatings\": \"200\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2016:10:29 12:18:04\", \"EXIF DateTimeDigitized\": \"2016:10:29 12:18:04\", \"EXIF ShutterSpeedValue\": \"105314/12655\", \"EXIF ApertureValue\": \"75235/11867\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"1\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF LightSource\": \"Unknown\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"50\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"800\", \"EXIF ExifImageLength\": \"1199\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF FileSource\": \"0\", \"EXIF SceneType\": \"0\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF Contrast\": \"Normal\", \"EXIF Saturation\": \"Normal\", \"EXIF Sharpness\": \"Normal\", \"EXIF SubjectDistanceRange\": \"0\"}",
+    "sha256": "8c86f5a70c758ed9c733a2e4c0470b7a2bce4cbef3b2d0e188310ee40299ad7a"
+}

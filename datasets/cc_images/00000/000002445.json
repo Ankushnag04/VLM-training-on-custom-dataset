@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> in her kitchen in Portland, OR, with bag of Canyon Coffee on the counter",
+    "url": "https://cdn.shopify.com/s/files/1/1493/1120/files/Michelle_Blade_grande.jpeg?v=1550119916",
+    "key": "000002445",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 400,
+    "original_height": 600,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"400\", \"EXIF ExifImageLength\": \"600\"}",
+    "sha256": "28db6e6ee0d04d56e1998536bae5e069a2dd70279acf6f75f61117a9a1db9832"
+}

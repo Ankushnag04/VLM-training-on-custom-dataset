@@ -1,0 +1,13 @@
+{
+    "caption": "Cat on the dog's head",
+    "url": "https://c.files.bbci.co.uk/1261C/production/_100729257_photojan0574306am.jpg",
+    "key": "000003231",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 549,
+    "original_height": 549,
+    "exif": "{\"Image XResolution\": \"96\", \"Image YResolution\": \"96\", \"Image ResolutionUnit\": \"Pixels/Inch\"}",
+    "sha256": "dbe3711bbab29028dac5d3fd178119150d211655a5e3f93dde52a533316ea6eb"
+}

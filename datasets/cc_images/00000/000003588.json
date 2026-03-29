@@ -1,0 +1,13 @@
+{
+    "caption": "An acrylic painting by<PERSON> of my cowboy photograph called ``Braving the Rain.''",
+    "url": "https://images.squarespace-cdn.com/content/v1/50631261e4b0e9530e2c53a7/1478461323283-0G2UKI8AOG8KGBNAHS2Z/ke17ZwdGBToddI8pDm48kPbpJW0vRzmCwFN0wwaDVtoUqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYy7Mythp_T-mtop-vrsUOmeInPi9iDjx9w8K4ZfjXt2dpG5N5lKo2Kn_GC4m2biA33CpPzFCFN2xCguz3WR7DobP7cJNZlDXbgJNE9ef52e8w/Braving+the+Rain+Acrylic+Painting+by+Kerma+Boyum",
+    "key": "000003588",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1500,
+    "original_height": 925,
+    "exif": "{\"Image Make\": \"Apple\", \"Image Model\": \"iPhone 6s\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"10.0.2\", \"Image DateTime\": \"2016-11-06T12:41:20-07:00\", \"Image Copyright\": \"Copyright (c) 2016 Todd Klassy. All Rights Reserved.\", \"Image ExifOffset\": \"258\", \"GPS GPSLatitudeRef\": \"N\", \"GPS GPSLatitude\": \"[33, 58, 983/100]\", \"GPS GPSLongitudeRef\": \"W\", \"GPS GPSLongitude\": \"[118, 27, 1323/100]\", \"GPS GPSAltitudeRef\": \"0\", \"GPS GPSAltitude\": \"1241/256\", \"GPS GPSTimeStamp\": \"[15, 26, 48]\", \"GPS GPSSpeedRef\": \"K\", \"GPS GPSSpeed\": \"0\", \"GPS GPSImgDirectionRef\": \"M\", \"GPS GPSImgDirection\": \"45607/141\", \"GPS GPSDestBearingRef\": \"M\", \"GPS GPSDestBearing\": \"45607/141\", \"GPS GPSDate\": \"2016:10:31\", \"Image GPSInfo\": \"676\", \"EXIF ExposureTime\": \"1/30\", \"EXIF FNumber\": \"11/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ISOSpeedRatings\": \"50\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2016:10:31 08:26:49\", \"EXIF DateTimeDigitized\": \"2016:10:31 08:26:49\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"7439/1516\", \"EXIF ApertureValue\": \"7892/3469\", \"EXIF BrightnessValue\": \"3873/1003\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"83/20\", \"EXIF SubSecTimeOriginal\": \"226\", \"EXIF SubSecTimeDigitized\": \"226\", \"EXIF ExifImageWidth\": \"1500\", \"EXIF ExifImageLength\": \"925\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF SceneType\": \"0\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF FocalLengthIn35mmFilm\": \"29\", \"EXIF SceneCaptureType\": \"Standard\"}",
+    "sha256": "347bdf4deb5340b6cfc2012dab63eee90befa4c723d2dc6526a5c2d93433b764"
+}

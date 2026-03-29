@@ -1,0 +1,13 @@
+{
+    "caption": "Bedroom at the care home",
+    "url": "https://standrews-carehome.co.uk/wp-content/uploads/2019/09/106-HDR-bedroom-800.jpg",
+    "key": "000000931",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 800,
+    "original_height": 533,
+    "exif": "{\"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS 5D Mark III\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"GIMP 2.10.12\", \"Image DateTime\": \"2019:09:24 12:06:24\", \"Image Artist\": \"Adam Elijah Sendall\", \"Image Copyright\": \"@AESPhotography2017\", \"Image ExifOffset\": \"252\", \"Thumbnail ImageWidth\": \"256\", \"Thumbnail ImageLength\": \"170\", \"Thumbnail BitsPerSample\": \"[8, 8, 8]\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail PhotometricInterpretation\": \"6\", \"Thumbnail SamplesPerPixel\": \"3\", \"Thumbnail JPEGInterchangeFormat\": \"904\", \"Thumbnail JPEGInterchangeFormatLength\": \"8101\", \"EXIF ExposureTime\": \"1/50\", \"EXIF FNumber\": \"71/10\", \"EXIF ExposureProgram\": \"Aperture Priority\", \"EXIF ISOSpeedRatings\": \"400\", \"EXIF SensitivityType\": \"Recommended Exposure Index\", \"EXIF RecommendedExposureIndex\": \"400\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2019:07:11 13:54:51\", \"EXIF DateTimeDigitized\": \"2019:07:11 13:54:51\", \"EXIF ShutterSpeedValue\": \"352741/62500\", \"EXIF ApertureValue\": \"2827819/500000\", \"EXIF ExposureBiasValue\": \"-2\", \"EXIF MaxApertureValue\": \"35/8\", \"EXIF MeteringMode\": \"Spot\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"12\", \"EXIF SubSecTimeOriginal\": \"671\", \"EXIF SubSecTimeDigitized\": \"671\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF FocalPlaneXResolution\": \"1600\", \"EXIF FocalPlaneYResolution\": \"1600\", \"EXIF FocalPlaneResolutionUnit\": \"3\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Auto Bracket\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF BodySerialNumber\": \"063024032628\", \"EXIF LensSpecification\": \"[12, 24, 0/0, 0/0]\", \"EXIF LensModel\": \"12-24mm\", \"EXIF LensSerialNumber\": \"0000000000\"}",
+    "sha256": "194c0b814e90fd62d24dd02ab7bdddcb1b90e2f7daa8d678db7a97567356b039"
+}

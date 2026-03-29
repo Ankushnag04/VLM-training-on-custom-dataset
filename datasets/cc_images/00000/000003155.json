@@ -1,0 +1,13 @@
+{
+    "caption": "Brown sausage in a bun on a brown plate in front of pink flowers.",
+    "url": "http://www.acupofcharming.com/wp-content/uploads/EpcotFoodandWineBratwurst.jpg",
+    "key": "000003155",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 750,
+    "original_height": 1000,
+    "exif": "{\"Image ImageWidth\": \"3024\", \"Image ImageLength\": \"4032\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image PhotometricInterpretation\": \"2\", \"Image Make\": \"Apple\", \"Image Model\": \"iPhone X\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CS5.1 Macintosh\", \"Image DateTime\": \"2019:10:23 15:05:06\", \"Image TileWidth\": \"512\", \"Image TileLength\": \"512\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"308\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"970\", \"Thumbnail JPEGInterchangeFormatLength\": \"7246\", \"EXIF ExposureTime\": \"1/60\", \"EXIF FNumber\": \"12/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ISOSpeedRatings\": \"20\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2019:09:14 17:49:56\", \"EXIF DateTimeDigitized\": \"2019:09:14 17:49:56\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"5122/867\", \"EXIF ApertureValue\": \"4845/1918\", \"EXIF BrightnessValue\": \"233100/37049\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"6\", \"EXIF SubjectArea\": \"[2007, 1503, 2209, 1327]\", \"EXIF SubSecTimeOriginal\": \"967\", \"EXIF SubSecTimeDigitized\": \"967\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"750\", \"EXIF ExifImageLength\": \"1000\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF SceneType\": \"0\", \"EXIF CustomRendered\": \"8\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF FocalLengthIn35mmFilm\": \"52\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF LensSpecification\": \"[4, 6, 9/5, 12/5]\", \"EXIF LensMake\": \"Apple\", \"EXIF LensModel\": \"iPhone X back dual camera 6mm f/2.4\"}",
+    "sha256": "c5f045d22ce4220d0a3e0fbf520d1f29a25080322334ab9047576edd93de63f2"
+}

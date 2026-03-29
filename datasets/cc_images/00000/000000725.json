@@ -1,0 +1,13 @@
+{
+    "caption": "The Shepherd's Inn, Haslingden Road, Rawtenstall",
+    "url": "https://windypics.piwigo.com/_datas/t/1/x/t1xoq3tqnn/i/uploads/t/1/x/t1xoq3tqnn//2018/06/23/20180623221912-71c13c30-me.jpg",
+    "key": "000000725",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 724,
+    "original_height": 594,
+    "exif": "{\"Image ImageWidth\": \"4714\", \"Image ImageLength\": \"3202\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image PhotometricInterpretation\": \"2\", \"Image Make\": \"PENTAX\", \"Image Model\": \"PENTAX K-5\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CC 2018 (Windows)\", \"Image DateTime\": \"2018:06:23 21:17:54\", \"Image Artist\": \"Alan Gale\", \"Image Copyright\": \"\\u00a9 A.Gale (windypics.me.uk) 2018\", \"Image ExifOffset\": \"356\", \"GPS GPSVersionID\": \"[0, 0, 0, 0]\", \"Image GPSInfo\": \"804\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"300\", \"Thumbnail YResolution\": \"300\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"918\", \"Thumbnail JPEGInterchangeFormatLength\": \"8415\", \"EXIF ExposureTime\": \"1/640\", \"EXIF FNumber\": \"10\", \"EXIF ExposureProgram\": \"Unidentified\", \"EXIF ISOSpeedRatings\": \"400\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2018:06:21 15:48:59\", \"EXIF DateTimeDigitized\": \"2018:06:21 15:48:59\", \"EXIF ShutterSpeedValue\": \"1165241/125000\", \"EXIF ApertureValue\": \"415241/62500\", \"EXIF ExposureBiasValue\": \"-7/10\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"18\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"1650\", \"EXIF ExifImageLength\": \"1352\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF FileSource\": \"0\", \"EXIF SceneType\": \"0\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF FocalLengthIn35mmFilm\": \"27\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF Contrast\": \"Normal\", \"EXIF Saturation\": \"Normal\", \"EXIF Sharpness\": \"Normal\", \"EXIF SubjectDistanceRange\": \"3\", \"EXIF LensModel\": \"18 mm\"}",
+    "sha256": "73763fe9324b7630504058e67930107e825e9a9a1cbea98018393e810645ec00"
+}

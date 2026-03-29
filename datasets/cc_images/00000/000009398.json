@@ -1,0 +1,13 @@
+{
+    "caption": "A New Orleans studio portrait headshot of <PERSON>. Image by New Orleans based portrait photographer, <PERSON>",
+    "url": "https://images.squarespace-cdn.com/content/v1/5984d4a67131a57592deb229/1502247788673-5LMN9PNU9JFGI7LOTL6A/ke17ZwdGBToddI8pDm48kAu19qeWqJm386BMrkPoU6l7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QHyNOqBUUEtDDsRWrJLTmnhbJtrfwp8bfXu9iW6Tjn8SrqYlXXF7Ljs5kSU1ouc7tnAZCB-U0gd2ZZv11Jpv0/_D805794.jpg?format=500w",
+    "key": "000009398",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 500,
+    "original_height": 749,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"500\", \"EXIF ExifImageLength\": \"749\"}",
+    "sha256": "962eecc0e1551cc92ded824565b8278813364725e5d3e09995358a5fe0c1b2d4"
+}

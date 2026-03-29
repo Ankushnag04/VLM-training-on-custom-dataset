@@ -1,0 +1,13 @@
+{
+    "caption": "The Hunt For the Elusive Morel Mushroom thumbnail",
+    "url": "https://tyrant.s3.amazonaws.com/Img/Morels%20%282016%29/morels-featured-image_web.jpg",
+    "key": "000006385",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1200,
+    "original_height": 589,
+    "exif": "{\"Image XResolution\": \"79\", \"Image YResolution\": \"79\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"160\", \"Thumbnail JPEGInterchangeFormatLength\": \"18422\"}",
+    "sha256": "734c9d953512aed586b8f76b68de79e0a2553d6093b49b4bc628e1ec1139d287"
+}

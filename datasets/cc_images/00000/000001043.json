@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> wore an Oxfam wedding dress for her laid back and homemade wedding in her <PERSON>'s back garden. Photography by <PERSON>.",
+    "url": "https://www.lovemydress.net/wp-content/uploads/2016/04/wpid418994-oxfam-wedding-dress-34.jpg",
+    "key": "000001043",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 960,
+    "original_height": 640,
+    "exif": "{\"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS 5D Mark III\", \"Image XResolution\": \"609\", \"Image YResolution\": \"609\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop Lightroom 6.1.1 (Macintosh)\", \"Image DateTime\": \"2016:04:14 06:45:04\", \"Image ExifOffset\": \"218\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"870\", \"Thumbnail JPEGInterchangeFormatLength\": \"18041\", \"EXIF ExposureTime\": \"1/1600\", \"EXIF FNumber\": \"7/2\", \"EXIF ExposureProgram\": \"Manual\", \"EXIF ISOSpeedRatings\": \"1600\", \"EXIF SensitivityType\": \"Recommended Exposure Index\", \"EXIF RecommendedExposureIndex\": \"1600\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2014:08:23 16:09:34\", \"EXIF DateTimeDigitized\": \"2014:08:23 16:09:34\", \"EXIF ShutterSpeedValue\": \"665241/62500\", \"EXIF ApertureValue\": \"361471/100000\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"3\", \"EXIF MeteringMode\": \"Spot\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"24\", \"EXIF SubSecTimeOriginal\": \"83\", \"EXIF SubSecTimeDigitized\": \"83\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF FocalPlaneXResolution\": \"1100\", \"EXIF FocalPlaneYResolution\": \"1100\", \"EXIF FocalPlaneResolutionUnit\": \"3\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF BodySerialNumber\": \"183029004259\", \"EXIF LensSpecification\": \"[24, 24, 24, 24]\", \"EXIF LensModel\": \"EF24-70mm f/2.8L USM\", \"EXIF LensSerialNumber\": \"0000000000\"}",
+    "sha256": "176a712bfa3c1c2f4119300486778bf2bc1049274532397fa83c8ed1625944d2"
+}

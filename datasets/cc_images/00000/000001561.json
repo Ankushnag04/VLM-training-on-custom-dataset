@@ -1,0 +1,13 @@
+{
+    "caption": "A letter of request from the French public national television broadcaster (1960)",
+    "url": "https://animation.filmarchives.jp/images/oofuji/ofuji_12_034_0_0_1_larg.jpg",
+    "key": "000001561",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1234,
+    "original_height": 1600,
+    "exif": "{\"Image ImageWidth\": \"5982\", \"Image ImageLength\": \"7755\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image Compression\": \"Uncompressed\", \"Image PhotometricInterpretation\": \"2\", \"Image ImageDescription\": \"HyperFocal: 0\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"400\", \"Image YResolution\": \"400\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CS6 (Windows)\", \"Image DateTime\": \"2017:01:07 14:22:20\", \"Image WhitePoint\": \"[1343036288/4294967295, 1413044224/4294967295]\", \"Image PrimaryChromaticities\": \"[2748779008/4294967295, 1417339264/4294967295, 257698048/858993459, 515396096/858993459, 128849024/858993459, 85899344/1431655765]\", \"Image ExifOffset\": \"368\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"506\", \"Thumbnail JPEGInterchangeFormatLength\": \"3498\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"1234\", \"EXIF ExifImageLength\": \"1600\"}",
+    "sha256": "7dbece61b0b5130881992b0ccf585d48d66d99eaeff0ffaf41516e48e98e17b3"
+}

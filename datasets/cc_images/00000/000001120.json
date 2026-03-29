@@ -1,0 +1,13 @@
+{
+    "caption": "Skiing above the clouds at Sunshine, Sunshine Village",
+    "url": "https://www.snow-forecast.com/system/images/32961/large/Sunshine.jpg?1568782987",
+    "key": "000001120",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 784,
+    "original_height": 441,
+    "exif": "{\"Image ImageWidth\": \"2015\", \"Image ImageLength\": \"1133\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Orientation\": \"Horizontal (normal)\", \"Image DateTime\": \"2017:01:09 14:35:53\", \"Image Make\": \"Palm\", \"Image Model\": \"Pre\", \"Image Software\": \"PaintShop Pro 15.00\", \"Image ExifOffset\": \"146\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"484\", \"Thumbnail JPEGInterchangeFormatLength\": \"5052\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ExifImageWidth\": \"2015\", \"EXIF ExifImageLength\": \"1133\", \"EXIF ExposureTime\": \"1/65536000\", \"EXIF FNumber\": \"12/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ApertureValue\": \"5/28\", \"EXIF Flash\": \"Flash did not fire, auto mode\", \"EXIF FocalLength\": \"100/73\"}",
+    "sha256": "2db756719e76b4b0a859e73da2b73280cf3b77760da2d429abb4dd39288c7c30"
+}

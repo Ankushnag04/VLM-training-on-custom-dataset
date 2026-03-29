@@ -1,0 +1,13 @@
+{
+    "caption": "This is an image of an artwork",
+    "url": "https://artlogic-res.cloudinary.com/w_785,h_525,c_limit,f_auto,fl_lossy/ws-luxembourgdayan/usr/exhibitions/images/8/theshapedcanvasrevisited_05.jpg",
+    "key": "000005637",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 785,
+    "original_height": 463,
+    "exif": "{}",
+    "sha256": "0315cb9d39e1ce8f7d058c82c65926df2fb02d46cd3b6f524545aa20b826f9c0"
+}

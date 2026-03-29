@@ -1,0 +1,13 @@
+{
+    "caption": "Photo of a Potted Plant",
+    "url": "https://images.pexels.com/photos/2528032/pexels-photo-2528032.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+    "key": "000001051",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 500,
+    "original_height": 656,
+    "exif": "{}",
+    "sha256": "db6d0ff6ffb75b4e9ac7002fb4d22f9abcd8b9abe13ecac75f4731a6d1e38a54"
+}

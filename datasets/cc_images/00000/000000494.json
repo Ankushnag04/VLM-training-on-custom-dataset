@@ -1,0 +1,13 @@
+{
+    "caption": "Blake Cottage in the village of Felpham. Photo Credit: \u00a9 <PERSON>.",
+    "url": "https://www.guidelondon.org.uk/wp-content/uploads/2018/03/Blake-Cottage-in-the-village-of-Felpham.jpg",
+    "key": "000000494",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 770,
+    "original_height": 578,
+    "exif": "{\"Image Make\": \"Apple\", \"Image Model\": \"iPhone SE\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"11.2.2\", \"Image DateTime\": \"2018:01:24 15:02:55\", \"Image ExifOffset\": \"194\", \"GPS GPSLatitudeRef\": \"N\", \"GPS GPSLatitude\": \"[50, 47, 959/50]\", \"GPS GPSLongitudeRef\": \"W\", \"GPS GPSLongitude\": \"[0, 39, 10]\", \"GPS GPSAltitudeRef\": \"0\", \"GPS GPSAltitude\": \"5609/1686\", \"GPS GPSTimeStamp\": \"[15, 2, 54]\", \"GPS GPSSpeedRef\": \"K\", \"GPS GPSSpeed\": \"0\", \"GPS GPSImgDirectionRef\": \"T\", \"GPS GPSImgDirection\": \"21340/183\", \"GPS GPSDestBearingRef\": \"T\", \"GPS GPSDestBearing\": \"21340/183\", \"GPS GPSDate\": \"2018:01:24\", \"GPS Tag 0x001F\": \"5\", \"Image GPSInfo\": \"1768\", \"EXIF ExposureTime\": \"1/50\", \"EXIF FNumber\": \"11/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ISOSpeedRatings\": \"32\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2018:01:24 15:02:55\", \"EXIF DateTimeDigitized\": \"2018:01:24 15:02:55\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"41016/7267\", \"EXIF ApertureValue\": \"7892/3469\", \"EXIF BrightnessValue\": \"8163/1513\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"83/20\", \"EXIF SubjectArea\": \"[2014, 1508, 2217, 1328]\", \"EXIF SubSecTimeOriginal\": \"217\", \"EXIF SubSecTimeDigitized\": \"217\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"770\", \"EXIF ExifImageLength\": \"578\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF SceneType\": \"0\", \"EXIF CustomRendered\": \"4\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF DigitalZoomRatio\": \"378/209\", \"EXIF FocalLengthIn35mmFilm\": \"53\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF LensSpecification\": \"[83/20, 83/20, 11/5, 11/5]\", \"EXIF LensMake\": \"Apple\", \"EXIF LensModel\": \"iPhone SE back camera 4.15mm f/2.2\"}",
+    "sha256": "146995353759bb9050b4b57b4d3b91c01dcd96d7e52fcdfd8792e3dffd038bb5"
+}

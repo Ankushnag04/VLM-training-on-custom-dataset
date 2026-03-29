@@ -1,0 +1,1 @@
+Lifting the print bed reveals the motherboard that controls the unit. This is the hardware that allows the printer to connect to the computer. The port on the left is the data and the port on the right is the power input.

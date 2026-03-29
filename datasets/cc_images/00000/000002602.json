@@ -1,0 +1,13 @@
+{
+    "caption": "The <PERSON> was set in Schlumberger's Bird on a Rock design in 1995. Photo courtesy",
+    "url": "https://theadventurine.com/wp-content/uploads/2017/11/670-11-1.jpg",
+    "key": "000002602",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 670,
+    "original_height": 788,
+    "exif": "{\"Image ImageWidth\": \"3848\", \"Image ImageLength\": \"5132\", \"Image BitsPerSample\": \"[8, 8, 8, 8]\", \"Image Compression\": \"LZW\", \"Image PhotometricInterpretation\": \"5\", \"Image ImageDescription\": \"214106B1\", \"Image Make\": \"HEIDELBERG PREPRESS\", \"Image Model\": \"Scanner DC3000\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"4\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CC (Macintosh)\", \"Image DateTime\": \"2017:11:21 11:24:50\", \"Image Artist\": \"T|Tiffany & Co. Studio\", \"Image ExifOffset\": \"372\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"522\", \"Thumbnail JPEGInterchangeFormatLength\": \"4949\", \"EXIF ExifVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"670\", \"EXIF ExifImageLength\": \"788\"}",
+    "sha256": "1ffbbe6e33d8a1dc13749cc29aeaa1c2073c467288faba8e3acbc8e752ea7f5b"
+}

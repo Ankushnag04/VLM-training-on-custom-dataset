@@ -1,0 +1,13 @@
+{
+    "caption": "Portrait of a red kitten on white",
+    "url": "https://cmkt-image-prd.freetls.fastly.net/0.1.0/ps/7815082/600/400/m1/fpc/wm1/g6akfmdpbkt2qihxmdsew3z1zs2doy2cpmgtqksehvx66lyuqrvijkvxjvqchxzv-.jpg?1582577659&s=5104ee1a76a98796c46a28165bfa8f81",
+    "key": "000002245",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 600,
+    "original_height": 400,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"600\", \"EXIF ExifImageLength\": \"400\"}",
+    "sha256": "1e0eb4ce94c221c636de987ed15d51237447b1451969b70c7f368fb1d2323cbb"
+}

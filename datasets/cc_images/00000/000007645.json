@@ -1,0 +1,13 @@
+{
+    "caption": "Someone writing on the paper",
+    "url": "https://image.shutterstock.com/z/stock-photo-someone-writing-on-the-paper-1231858237.jpg",
+    "key": "000007645",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1500,
+    "original_height": 1101,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"299999/1000\", \"Image YResolution\": \"299999/1000\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image ExifOffset\": \"90\", \"EXIF ExifImageWidth\": \"1500\", \"EXIF ExifImageLength\": \"1101\"}",
+    "sha256": "6088f5fd0d8f60b98cd55c089fe77468849af4d32eb82a958627dbc89179ea69"
+}

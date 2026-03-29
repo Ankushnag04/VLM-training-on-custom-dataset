@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> on the summit.",
+    "url": "https://www.idahoaclimbingguide.com/wp-content/uploads/PICT000331.jpg",
+    "key": "000005270",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 800,
+    "original_height": 577,
+    "exif": "{\"Image ImageDescription\": \"\", \"Image Make\": \"GCMC\", \"Image Model\": \"Scanner\", \"Image XResolution\": \"180\", \"Image YResolution\": \"180\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"UF14 13/05/07 v0.64\", \"Image DateTime\": \"2014:10:09 19:08:49\", \"Image Artist\": \"Picasa\", \"Image YCbCrPositioning\": \"Co-sited\", \"Image ExifOffset\": \"274\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"906\", \"Thumbnail JPEGInterchangeFormatLength\": \"6873\", \"EXIF ExposureTime\": \"1/18\", \"EXIF FNumber\": \"23/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ISOSpeedRatings\": \"50\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \":  :     :  :\", \"EXIF DateTimeDigitized\": \":  :     :  :\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"41/10\", \"EXIF ApertureValue\": \"22/5\", \"EXIF ExposureBiasValue\": \"-1\", \"EXIF MaxApertureValue\": \"22/5\", \"EXIF MeteringMode\": \"CenterWeightedAverage\", \"EXIF LightSource\": \"Unknown\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"13\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"800\", \"EXIF ExifImageLength\": \"577\", \"Interoperability InteroperabilityIndex\": \"R98\", \"Interoperability InteroperabilityVersion\": \"[0, 0, 0, 0]\", \"Interoperability RelatedImageWidth\": \"4416\", \"Interoperability RelatedImageLength\": \"2944\", \"EXIF InteroperabilityOffset\": \"758\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF FileSource\": \"0\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF Sharpness\": \"Normal\", \"EXIF ImageUniqueID\": \"d583237ca67c790b18f1730f9261616d\"}",
+    "sha256": "4778e37966c6516a906be39f0bd2bd708f7249bfd04656a15121f179e9e0edc4"
+}

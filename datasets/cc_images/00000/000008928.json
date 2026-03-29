@@ -1,0 +1,13 @@
+{
+    "caption": "THE GOLDEN GLOW OF THE SEA",
+    "url": "https://static.wixstatic.com/media/5545bb_9ff06e157a29476283a9d2da3a7e1263~mv2_d_4669_3754_s_4_2.jpg",
+    "key": "000008928",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 4669,
+    "original_height": 3754,
+    "exif": "{\"Image ImageWidth\": \"4669\", \"Image ImageLength\": \"3754\", \"Image BitsPerSample\": \"[8, 8, 8, 8]\", \"Image Compression\": \"LZW\", \"Image PhotometricInterpretation\": \"5\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"4\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CC 2015 (Windows)\", \"Image DateTime\": \"2017:10:31 16:54:59\", \"Image ExifOffset\": \"260\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"410\", \"Thumbnail JPEGInterchangeFormatLength\": \"12466\", \"EXIF ExifVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"4669\", \"EXIF ExifImageLength\": \"3754\"}",
+    "sha256": "34186bce819b0e0cd2ad6efd9b08159697f69572351fb7b2925d9fbaeb72fd0c"
+}

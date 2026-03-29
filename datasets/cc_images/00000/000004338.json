@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> who picked up a bronze medal in the <PERSON> section of the World Kickboxing Championships",
+    "url": "http://www.boynevalleymartialarts.com/images/gallery_2014/3.jpg",
+    "key": "000004338",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 640,
+    "original_height": 480,
+    "exif": "{\"Image ImageWidth\": \"480\", \"Image ImageLength\": \"358\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image PhotometricInterpretation\": \"2\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"2673/1000\", \"Image YResolution\": \"2673/1000\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CS5 Windows\", \"Image DateTime\": \"2015:01:27 18:52:26\", \"Image ExifOffset\": \"228\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"378\", \"Thumbnail JPEGInterchangeFormatLength\": \"6024\", \"EXIF ExifVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"640\", \"EXIF ExifImageLength\": \"480\"}",
+    "sha256": "505fd9cddfae3973d3270ad050d1da47fa0db192a76ce716e88b185422f1d4fe"
+}

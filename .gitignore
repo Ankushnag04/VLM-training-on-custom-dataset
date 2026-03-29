@@ -1,0 +1,6 @@
+venv/
+models/
+tokenizer_*.json
+__pycache__/
+*.log
+*.csv

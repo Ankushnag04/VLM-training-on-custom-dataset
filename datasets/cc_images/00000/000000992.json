@@ -1,0 +1,13 @@
+{
+    "caption": "The Book cover of ``Critical Theory of Technology''",
+    "url": "https://www.sfu.ca/~andrewf/bookcovers/Critical_Theory_Technology.jpg",
+    "key": "000000992",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 759,
+    "original_height": 1151,
+    "exif": "{\"Image Make\": \"Canon\", \"Image Model\": \"CanoScan LiDE 60\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"200\", \"Image YResolution\": \"200\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"CanoScan Toolbox 4.9.3\", \"Image DateTime\": \"2010:09:06 13:58:10\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"218\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail Orientation\": \"Horizontal (normal)\", \"Thumbnail XResolution\": \"200\", \"Thumbnail YResolution\": \"200\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"458\", \"Thumbnail JPEGInterchangeFormatLength\": \"1976\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeDigitized\": \"2010:09:06 13:58:10\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"759\", \"EXIF ExifImageLength\": \"1151\", \"EXIF FileSource\": \"0\", \"EXIF WhiteBalance\": \"Auto\"}",
+    "sha256": "4152a8353cbba35e925f51b8f0f322389f5b4e85d73038bbc7317755eebeb7f7"
+}

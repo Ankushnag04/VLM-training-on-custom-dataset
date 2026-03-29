@@ -1,0 +1,13 @@
+{
+    "caption": "A Week in Food on <PERSON>",
+    "url": "https://static1.squarespace.com/static/5564bef0e4b02c810ff236ad/56b64b3ffe5f746c4377b48e/58ced1d7893fc094658e5931/1490708963744/scallops+-+1.jpg?format=1000w",
+    "key": "000009011",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1000,
+    "original_height": 750,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"1000\", \"EXIF ExifImageLength\": \"750\"}",
+    "sha256": "4f5ee14ee725c338d673d86a330b0fe3d6beb7e9aa8a87c83559629f34d9802f"
+}

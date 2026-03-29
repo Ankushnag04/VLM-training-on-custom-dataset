@@ -1,0 +1,1 @@
+The Architectural component embodies a simple pod-like form that appears to be ``organically'' wrapped around the tree trunk

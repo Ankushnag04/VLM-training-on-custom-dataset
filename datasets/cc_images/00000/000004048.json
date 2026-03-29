@@ -1,0 +1,13 @@
+{
+    "caption": "Photo of a country road",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/image_data/file/82091/country-road.jpg",
+    "key": "000004048",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 960,
+    "original_height": 640,
+    "exif": "{\"Image ImageDescription\": \"Empty Serpentine Road Among Green Hills of Peak District National Park in UK\", \"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS 6D\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"paint.net 4.1.1\", \"Image DateTime\": \"2016:10:09 01:51:06\", \"Image Artist\": \"Eddie Cloud\", \"Image YCbCrPositioning\": \"Centered\", \"Image Copyright\": \"All Rights Reserved\", \"Image ExifOffset\": \"424\", \"Image SensitivityType\": \"Recommended Exposure Index\", \"Image RecommendedExposureIndex\": \"125\", \"Image ImageNumber\": \"0\", \"Image BodySerialNumber\": \"408051002186\", \"Image LensSpecification\": \"[16, 35, 0/0, 0/0]\", \"Image LensModel\": \"EF16-35mm f/4L IS USM\", \"Image LensSerialNumber\": \"3940004586\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"EXIF ExposureTime\": \"1/50\", \"EXIF FNumber\": \"13\", \"EXIF ExposureProgram\": \"Manual\", \"EXIF ISOSpeedRatings\": \"125\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2016:08:13 19:26:18\", \"EXIF DateTimeDigitized\": \"2016:08:13 19:26:18\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"11299/2002\", \"EXIF ApertureValue\": \"20197/2729\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"4\", \"EXIF MeteringMode\": \"Spot\", \"EXIF FocalLength\": \"21\", \"EXIF SubSecTimeOriginal\": \"41\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF FocalPlaneXResolution\": \"1520\", \"EXIF FocalPlaneYResolution\": \"1520\", \"EXIF FocalPlaneResolutionUnit\": \"3\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Manual\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF Saturation\": \"Normal\", \"EXIF Sharpness\": \"Normal\"}",
+    "sha256": "9d74b68769254df2c302db0f04ebb17977a7dbbc332ae7484032747726a302c4"
+}

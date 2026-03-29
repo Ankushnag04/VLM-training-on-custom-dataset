@@ -1,0 +1,13 @@
+{
+    "caption": "Portrait of the Artist as Middle-aged",
+    "url": "http://schoonermoon.com/wp-content/uploads/2010/02/Es-DLPhoto.jpg",
+    "key": "000007190",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 573,
+    "original_height": 711,
+    "exif": "{\"Image ImageWidth\": \"573\", \"Image ImageLength\": \"711\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image Compression\": \"Uncompressed\", \"Image PhotometricInterpretation\": \"2\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"300\", \"Image YResolution\": \"300\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop Elements 8.0 Macintosh\", \"Image DateTime\": \"2010:02:18 11:32:59\", \"Image ExifOffset\": \"264\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"402\", \"Thumbnail JPEGInterchangeFormatLength\": \"5019\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"573\", \"EXIF ExifImageLength\": \"711\"}",
+    "sha256": "d664a70765a2dd98f5d2bcfb48069e80740d2b99a18e5dde528e5c39432cfc85"
+}

@@ -1,0 +1,13 @@
+{
+    "caption": "A local water supply near the gold mine in Sumbawa",
+    "url": "https://s3.amazonaws.com/exposure-media/production/photos/f5ik2yq4i347yzqlcg6gpsyvir9tmc44zscg/original.jpg?fm=pjpg&auto=format&fm=jpg&w=1100",
+    "key": "000001940",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 4160,
+    "original_height": 3120,
+    "exif": "{\"Image Make\": \"OPPO\", \"Image Model\": \"F1f\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"132\", \"GPS GPSLatitudeRef\": \"S\", \"GPS GPSLatitude\": \"[8, 44, 292893/5000]\", \"GPS GPSLongitudeRef\": \"E\", \"GPS GPSLongitude\": \"[116, 51, 132879/10000]\", \"GPS GPSAltitudeRef\": \"0\", \"GPS GPSAltitude\": \"0\", \"GPS GPSTimeStamp\": \"[0, 29, 15]\", \"GPS GPSProcessingMethod\": \"ASCII\", \"GPS GPSDate\": \"2016:09:09\", \"Image GPSInfo\": \"498\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"814\", \"Thumbnail JPEGInterchangeFormatLength\": \"15154\", \"EXIF ExposureTime\": \"1/1374\", \"EXIF FNumber\": \"11/5\", \"EXIF ISOSpeedRatings\": \"100\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2016:09:09 08:29:15\", \"EXIF DateTimeDigitized\": \"2002:12:08 12:00:00\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"1303/125\", \"EXIF ApertureValue\": \"227/100\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"173/50\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"4160\", \"EXIF ExifImageLength\": \"3120\", \"Interoperability InteroperabilityIndex\": \"R98\", \"Interoperability InteroperabilityVersion\": \"[0, 0, 0, 0]\", \"EXIF InteroperabilityOffset\": \"468\", \"EXIF ExposureIndex\": \"120\", \"EXIF GainControl\": \"Low gain up\"}",
+    "sha256": "ce6f398710243cf9fd9cabaa312361c8510a29763493d4ea026455a0794cab95"
+}

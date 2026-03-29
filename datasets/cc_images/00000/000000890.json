@@ -1,0 +1,13 @@
+{
+    "caption": "The Secret by <PERSON> - Book Cover",
+    "url": "https://www.jennifermoss.com/wp-content/uploads/2020/01/thesecret-bookcover.jpg",
+    "key": "000000890",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 534,
+    "original_height": 800,
+    "exif": "{\"Image ImageWidth\": \"907\", \"Image ImageLength\": \"1360\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image PhotometricInterpretation\": \"2\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop 21.0 (Macintosh)\", \"Image DateTime\": \"2020:01:26 10:31:41\", \"Image ExifOffset\": \"236\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"386\", \"Thumbnail JPEGInterchangeFormatLength\": \"6800\", \"EXIF ExifVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"534\", \"EXIF ExifImageLength\": \"800\"}",
+    "sha256": "78b655c861100b5cf49ce41d3343f0ce2d6b046d116ff4b2d798d9909f2d3ccb"
+}

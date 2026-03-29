@@ -1,0 +1,13 @@
+{
+    "caption": "The 200 block of West Grove Street in Pomona, as viewed in a Google Street View image in February of 2019.",
+    "url": "https://ktla.com/wp-content/uploads/sites/4/2019/05/pomona-map.jpg?w=1920&h=1080&crop=1",
+    "key": "000008545",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 1920,
+    "original_height": 1080,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop Elements 10.0 Macintosh\", \"Image DateTime\": \"2019:05:05 16:49:35\", \"Image ExifOffset\": \"176\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"314\", \"Thumbnail JPEGInterchangeFormatLength\": \"10022\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"1920\", \"EXIF ExifImageLength\": \"1080\"}",
+    "sha256": "b717b23a7dc7239307193d8cc07f1425229ad778727f42e4409bbe4fd2ceea98"
+}

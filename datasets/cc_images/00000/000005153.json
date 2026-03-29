@@ -1,0 +1,13 @@
+{
+    "caption": "Cymbals of every shape and size!",
+    "url": "https://static.wixstatic.com/media/be6e4b_b9a4ca7b822c4e11b137f730be0c0156~mv2_d_2448_2448_s_4_2.jpg",
+    "key": "000005153",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 2448,
+    "original_height": 2448,
+    "exif": "{\"Image Make\": \"Apple\", \"Image Model\": \"iPad (5th generation)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Instagram\", \"Image DateTime\": \"2018:10:11 18:30:55\", \"Image ExifOffset\": \"196\", \"GPS GPSLatitudeRef\": \"S\", \"GPS GPSLatitude\": \"[37, 44, 10]\", \"GPS GPSLongitudeRef\": \"E\", \"GPS GPSLongitude\": \"[145, 5, 2591/100]\", \"GPS GPSAltitude\": \"2026/25\", \"GPS GPSTimeStamp\": \"[0, 0, 0]\", \"GPS GPSDOP\": \"1\", \"GPS GPSDate\": \"1970:01:01\", \"Image GPSInfo\": \"1636\", \"EXIF ExposureTime\": \"1/50\", \"EXIF FNumber\": \"12/5\", \"EXIF ExposureProgram\": \"Program Normal\", \"EXIF ISOSpeedRatings\": \"32\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2018:10:11 18:30:55\", \"EXIF DateTimeDigitized\": \"2018:10:11 18:30:55\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"55537/9839\", \"EXIF ApertureValue\": \"4845/1918\", \"EXIF BrightnessValue\": \"3194/639\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"No flash function\", \"EXIF FocalLength\": \"33/10\", \"EXIF SubjectArea\": \"[1631, 1223, 1795, 1077]\", \"EXIF SubSecTimeOriginal\": \"607\", \"EXIF SubSecTimeDigitized\": \"607\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"2448\", \"EXIF ExifImageLength\": \"2448\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF SceneType\": \"0\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF FocalLengthIn35mmFilm\": \"31\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF LensSpecification\": \"[33/10, 33/10, 12/5, 12/5]\", \"EXIF LensMake\": \"Apple\", \"EXIF LensModel\": \"iPad (5th generation) back camera 3.3mm f/2.4\"}",
+    "sha256": "3a569d3a528e423c35681ce9e4e13aaf23f41de544c234fd85b7f34209660a62"
+}

@@ -1,0 +1,13 @@
+{
+    "caption": "Morning tea on the dock at Lake Crescent",
+    "url": "http://alia.link/wp-content/uploads/2017/08/Lake-Crescent-2000px-780x520.jpg",
+    "key": "000003700",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 780,
+    "original_height": 520,
+    "exif": "{\"Image Make\": \"LG Electronics\", \"Image Model\": \"LG-H810\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop Elements 9.0 Windows\", \"Image DateTime\": \"2017:01:03 13:05:27\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"244\", \"GPS GPSAltitudeRef\": \"9/5\", \"GPS GPSAltitude\": \"0\", \"Image GPSInfo\": \"1280\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"1422\", \"Thumbnail JPEGInterchangeFormatLength\": \"4569\", \"EXIF ExposureTime\": \"1/480\", \"EXIF FNumber\": \"9/5\", \"EXIF ExposureProgram\": \"Unidentified\", \"EXIF ISOSpeedRatings\": \"50\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2015:06:28 07:54:56\", \"EXIF DateTimeDigitized\": \"2015:06:28 07:54:56\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"4453/500\", \"EXIF ApertureValue\": \"169/100\", \"EXIF BrightnessValue\": \"669/100\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"CenterWeightedAverage\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"221/50\", \"EXIF SubSecTime\": \"618226\", \"EXIF SubSecTimeOriginal\": \"618226\", \"EXIF SubSecTimeDigitized\": \"618226\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"sRGB\", \"EXIF ExifImageWidth\": \"2000\", \"EXIF ExifImageLength\": \"1125\", \"Interoperability InteroperabilityIndex\": \"R98\", \"Interoperability InteroperabilityVersion\": \"[0, 0, 0, 0]\", \"EXIF InteroperabilityOffset\": \"1248\", \"EXIF SensingMethod\": \"Not defined\", \"EXIF SceneType\": \"0\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF DigitalZoomRatio\": \"1\", \"EXIF SceneCaptureType\": \"Standard\"}",
+    "sha256": "b78b0a7f794a44fff28923241ca42efef0b4614c7da7e5390da1656c4570288b"
+}

@@ -1,0 +1,13 @@
+{
+    "caption": "The crowd gathers at the Glastonbury Festival at Worthy Farm, Pilton on June 28, 2015 in Glastonbury, England",
+    "url": "https://api.time.com/wp-content/uploads/2015/10/gettyimages-478885788.jpg",
+    "key": "000004763",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 3000,
+    "original_height": 1997,
+    "exif": "{\"Image Make\": \"NIKON CORPORATION\", \"Image Model\": \"NIKON D4S\", \"Image Artist\": \"Ian Gavan\", \"Image ExifOffset\": \"216\", \"EXIF ExposureTime\": \"1/640\", \"EXIF FNumber\": \"4\", \"EXIF ExposureProgram\": \"Manual\", \"EXIF ISOSpeedRatings\": \"400\", \"EXIF SensitivityType\": \"Recommended Exposure Index\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2015:06:28 19:20:27\", \"EXIF DateTimeDigitized\": \"2015:06:28 19:20:27\", \"EXIF ShutterSpeedValue\": \"1165241/125000\", \"EXIF ApertureValue\": \"4\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"3\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF LightSource\": \"Unknown\", \"EXIF Flash\": \"Flash did not fire\", \"EXIF FocalLength\": \"14\", \"EXIF SubSecTimeOriginal\": \"03\", \"EXIF SubSecTimeDigitized\": \"03\", \"EXIF FocalPlaneXResolution\": \"44855751/32768\", \"EXIF FocalPlaneYResolution\": \"44855751/32768\", \"EXIF FocalPlaneResolutionUnit\": \"3\", \"EXIF SensingMethod\": \"One-chip color area\", \"EXIF FileSource\": \"0\", \"EXIF SceneType\": \"0\", \"EXIF CVAPattern\": \"[0, 0, 0, 0, 0, 0, 0, 0]\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF DigitalZoomRatio\": \"1\", \"EXIF FocalLengthIn35mmFilm\": \"14\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF GainControl\": \"Low gain up\", \"EXIF Contrast\": \"Normal\", \"EXIF Saturation\": \"Soft\", \"EXIF Sharpness\": \"Hard\", \"EXIF SubjectDistanceRange\": \"0\", \"EXIF BodySerialNumber\": \"2013248\", \"EXIF LensSpecification\": \"[14, 24, 14/5, 14/5]\", \"EXIF LensModel\": \"14.0-24.0 mm f/2.8\"}",
+    "sha256": "45af91459cc34acfe4f0854dd6b6261810ed810a001ae862376771944ea5094c"
+}

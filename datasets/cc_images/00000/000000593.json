@@ -1,0 +1,13 @@
+{
+    "caption": "Luke the Keys Dog Portrait",
+    "url": "https://static.wixstatic.com/media/fcb93f_23cca4c7ab8b445994a88e86c2336bf6~mv2_d_3560_2373_s_2.jpg",
+    "key": "000000593",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 3560,
+    "original_height": 2373,
+    "exif": "{\"Image ImageWidth\": \"3560\", \"Image ImageLength\": \"2373\", \"Image BitsPerSample\": \"[16, 16, 16]\", \"Image Compression\": \"Adobe Deflate\", \"Image PhotometricInterpretation\": \"2\", \"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS REBEL T3\", \"Image Orientation\": \"Horizontal (normal)\", \"Image SamplesPerPixel\": \"3\", \"Image XResolution\": \"240\", \"Image YResolution\": \"240\", \"Image PlanarConfiguration\": \"1\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CC 2019 (Macintosh)\", \"Image DateTime\": \"2019:05:05 13:56:58\", \"Image ExifOffset\": \"312\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"994\", \"Thumbnail JPEGInterchangeFormatLength\": \"4880\", \"EXIF ExposureTime\": \"1/500\", \"EXIF FNumber\": \"28/5\", \"EXIF ExposureProgram\": \"Manual\", \"EXIF ISOSpeedRatings\": \"1600\", \"EXIF SensitivityType\": \"Recommended Exposure Index\", \"EXIF RecommendedExposureIndex\": \"1600\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2019:04:26 18:15:20\", \"EXIF DateTimeDigitized\": \"2019:04:26 18:15:20\", \"EXIF ShutterSpeedValue\": \"1120723/125000\", \"EXIF ApertureValue\": \"2485427/500000\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"5\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"250\", \"EXIF SubSecTimeOriginal\": \"20\", \"EXIF SubSecTimeDigitized\": \"20\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"3560\", \"EXIF ExifImageLength\": \"2373\", \"EXIF FocalPlaneXResolution\": \"854400/181\", \"EXIF FocalPlaneYResolution\": \"569600/119\", \"EXIF FocalPlaneResolutionUnit\": \"2\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Manual\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF BodySerialNumber\": \"242173044733\", \"EXIF LensSpecification\": \"[55, 250, 0/0, 0/0]\", \"EXIF LensModel\": \"EF-S55-250mm f/4-5.6 IS STM\", \"EXIF LensSerialNumber\": \"000080d925\"}",
+    "sha256": "8c2c10b40256ecd3de0fd6d8720d628a5f16d012e672b84541e46f5d66aa1e4e"
+}

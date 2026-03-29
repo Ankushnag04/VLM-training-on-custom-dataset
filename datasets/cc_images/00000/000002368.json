@@ -1,0 +1,13 @@
+{
+    "caption": "Bathroom of The Foundry, Lower Chatham Street, Manchester M1",
+    "url": "https://lid.zoocdn.com/645/430/61be6877769e0c222f597371354e98f9ddcd97cc.jpg",
+    "key": "000002368",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 645,
+    "original_height": 430,
+    "exif": "{\"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"72\", \"Image YResolution\": \"72\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image YCbCrPositioning\": \"Centered\", \"Image ExifOffset\": \"102\", \"EXIF ExifVersion\": \"\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"645\", \"EXIF ExifImageLength\": \"430\"}",
+    "sha256": "d2a2aa021b6605e18bf70469f042523ef6c3b80ac820f3dacd665ea8e75ac0f4"
+}

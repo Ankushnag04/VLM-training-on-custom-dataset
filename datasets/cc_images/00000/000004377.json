@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> on the Red Carpet - 48th ACM Awards",
+    "url": "https://wwwimage-secure.cbsstatic.com/base/files/103211_d0105.jpg",
+    "key": "000004377",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 3264,
+    "original_height": 4896,
+    "exif": "{\"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS-1D Mark IV\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"150\", \"Image YResolution\": \"150\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image DateTime\": \"2013:04:07 16:22:27\", \"Image Artist\": \"Francis Specker\", \"Image WhitePoint\": \"[313/1000, 329/1000]\", \"Image PrimaryChromaticities\": \"[16/25, 33/100, 21/100, 71/100, 3/20, 3/50]\", \"Image YCbCrCoefficients\": \"[299/1000, 587/1000, 57/500]\", \"Image YCbCrPositioning\": \"Co-sited\", \"Image Copyright\": \"ALL RIGHTS RESERVERED\", \"Image ExifOffset\": \"484\", \"GPS GPSVersionID\": \"[0, 0, 0, 0]\", \"Image GPSInfo\": \"10040\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"72\", \"Thumbnail YResolution\": \"72\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"11928\", \"Thumbnail JPEGInterchangeFormatLength\": \"11676\", \"EXIF ExposureTime\": \"1/250\", \"EXIF FNumber\": \"71/10\", \"EXIF ExposureProgram\": \"Manual\", \"EXIF ISOSpeedRatings\": \"400\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2013:04:07 16:22:27\", \"EXIF DateTimeDigitized\": \"2013:04:07 16:22:27\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"8\", \"EXIF ApertureValue\": \"45/8\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash fired, compulsory flash mode\", \"EXIF FocalLength\": \"24\", \"EXIF SubSecTime\": \"76\", \"EXIF SubSecTimeOriginal\": \"76\", \"EXIF SubSecTimeDigitized\": \"76\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"3264\", \"EXIF ExifImageLength\": \"4896\", \"Interoperability InteroperabilityIndex\": \"R03\", \"Interoperability InteroperabilityVersion\": \"[0, 0, 0, 0]\", \"EXIF InteroperabilityOffset\": \"9986\", \"EXIF FocalPlaneXResolution\": \"163200/43\", \"EXIF FocalPlaneYResolution\": \"816000/209\", \"EXIF FocalPlaneResolutionUnit\": \"2\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Manual Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF Gamma\": \"11/5\"}",
+    "sha256": "e9c9212e14093a1b5aedd56e1020f7fc222a4915a39b3ce33b525b90e1a6e506"
+}

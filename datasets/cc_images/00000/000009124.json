@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON> | The Salt Lake Tribune Wheeler Canyon trail in Ogden. (July 30, 2013.)",
+    "url": "https://archive.sltrib.com/images/2013/0814/rec_hike_080813~0.jpg",
+    "key": "000009124",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 500,
+    "original_height": 750,
+    "exif": "{\"Image ImageWidth\": \"2848\", \"Image ImageLength\": \"4272\", \"Image BitsPerSample\": \"[8, 8, 8]\", \"Image PhotometricInterpretation\": \"2\", \"Image Make\": \"Canon\", \"Image Model\": \"Canon EOS REBEL T3\", \"Image Orientation\": \"Horizontal (normal)\", \"Image XResolution\": \"3/125\", \"Image YResolution\": \"240\", \"Image ResolutionUnit\": \"Pixels/Inch\", \"Image Software\": \"Adobe Photoshop CS5 Macintosh\", \"Image DateTime\": \"2013:08:01 14:11:55\", \"Image YCbCrPositioning\": \"Co-sited\", \"Image ExifOffset\": \"292\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail XResolution\": \"240\", \"Thumbnail YResolution\": \"240\", \"Thumbnail ResolutionUnit\": \"Pixels/Inch\", \"Thumbnail JPEGInterchangeFormat\": \"1394\", \"Thumbnail JPEGInterchangeFormatLength\": \"11325\", \"EXIF ExposureTime\": \"1/80\", \"EXIF FNumber\": \"5\", \"EXIF ExposureProgram\": \"Unidentified\", \"EXIF ISOSpeedRatings\": \"640\", \"EXIF SensitivityType\": \"Recommended Exposure Index\", \"EXIF RecommendedExposureIndex\": \"640\", \"EXIF ExifVersion\": \"\", \"EXIF DateTimeOriginal\": \"2013:07:30 06:11:59\", \"EXIF DateTimeDigitized\": \"2013:07:30 06:11:59\", \"EXIF ComponentsConfiguration\": \"\", \"EXIF ShutterSpeedValue\": \"51/8\", \"EXIF ApertureValue\": \"37/8\", \"EXIF ExposureBiasValue\": \"0\", \"EXIF MaxApertureValue\": \"37/8\", \"EXIF SubjectDistance\": \"4294967295\", \"EXIF MeteringMode\": \"Pattern\", \"EXIF Flash\": \"Flash did not fire, compulsory flash mode\", \"EXIF FocalLength\": \"40\", \"EXIF SubSecTime\": \"33\", \"EXIF SubSecTimeOriginal\": \"33\", \"EXIF SubSecTimeDigitized\": \"33\", \"EXIF FlashPixVersion\": \"\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"2848\", \"EXIF ExifImageLength\": \"4272\", \"EXIF FocalPlaneXResolution\": \"854400/181\", \"EXIF FocalPlaneYResolution\": \"569600/119\", \"EXIF FocalPlaneResolutionUnit\": \"2\", \"EXIF CustomRendered\": \"Normal\", \"EXIF ExposureMode\": \"Auto Exposure\", \"EXIF WhiteBalance\": \"Auto\", \"EXIF SceneCaptureType\": \"Standard\", \"EXIF CameraOwnerName\": \"\", \"EXIF BodySerialNumber\": \"202063082996\", \"EXIF LensSpecification\": \"[18, 55, 0/0, 0/0]\", \"EXIF LensModel\": \"EF-S18-55mm f/3.5-5.6 IS II\", \"EXIF LensSerialNumber\": \"000000ac89\"}",
+    "sha256": "8f4c0cba88989747af4125d183adc3bb9bf58f424df7c096287b2f4404b1197f"
+}

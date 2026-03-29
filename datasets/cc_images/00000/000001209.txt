@@ -1,0 +1,1 @@
+Roam lets users browse through real maps, using geotagging technology to locate and feature places that other <PERSON> have tagged.

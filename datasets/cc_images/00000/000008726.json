@@ -1,0 +1,13 @@
+{
+    "caption": "<PERSON>",
+    "url": "http://ecx.images-amazon.com/images/I/41NcfrFnD5L.jpg",
+    "key": "000008726",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 500,
+    "original_height": 500,
+    "exif": "{\"Image ExifOffset\": \"26\"}",
+    "sha256": "582bb8157872ffa35cc19c198c886a304666e082ee850c08c1663805581ef1f2"
+}

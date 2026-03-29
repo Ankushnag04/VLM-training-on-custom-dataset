@@ -1,0 +1,13 @@
+{
+    "caption": "A map showing the location of the wall from coast to coast across Britain.",
+    "url": "https://mooc-images.ncl.ac.uk/hadrian/ncl/Hadrians_Wall_1200.jpg",
+    "key": "000004440",
+    "status": "success",
+    "error_message": null,
+    "width": 224,
+    "height": 224,
+    "original_width": 7562,
+    "original_height": 4248,
+    "exif": "{\"Image ExifOffset\": \"13580\", \"Thumbnail ImageWidth\": \"200\", \"Thumbnail ImageLength\": \"112\", \"Thumbnail Compression\": \"JPEG (old-style)\", \"Thumbnail Orientation\": \"Horizontal (normal)\", \"Thumbnail JPEGInterchangeFormat\": \"50\", \"Thumbnail JPEGInterchangeFormatLength\": \"13512\", \"EXIF Orientation\": \"Horizontal (normal)\", \"EXIF XResolution\": \"1200\", \"EXIF YResolution\": \"1200\", \"EXIF ResolutionUnit\": \"Pixels/Inch\", \"EXIF DateTimeDigitized\": \"2014-08-18T10:34:06+01:00\", \"EXIF ColorSpace\": \"Uncalibrated\", \"EXIF ExifImageWidth\": \"7562\", \"EXIF ExifImageLength\": \"4248\"}",
+    "sha256": "fe2510bc1da4b0427100ded30b9aee93cc3dc02a0a80ba912dfc31e33d09e0f3"
+}
